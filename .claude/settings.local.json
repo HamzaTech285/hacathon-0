@@ -1,0 +1,50 @@
+{
+  "env": {
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-4.5-air",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-4.7",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-4.7"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(\"D:\\\\Coding\\\\Digital-FE-Main\\\\.venv\\\\Scripts\\\\pip.exe\" install:*)",
+      "Bash(\"D:/Coding/Digital-FE-Main/.venv/Scripts/python.exe\":*)",
+      "Bash(\"C:/Users/Administrator/AppData/Local/Programs/Python/Python313/python.exe\":*)",
+      "Bash(\"C:/Users/Administrator/AppData/Local/Programs/Python/Python313/python.exe\" \"C:\\\\Digital-FTE-Vault\\\\.claude\\\\skills\\\\docx-processor\\\\scripts\\\\convert_docx_to_md.py\" \"C:\\\\Digital-FTE-Vault\\\\Personal AI Employee Hackathon 0.docx\" \"C:\\\\Digital-FTE-Vault\\\\AI_Employee_Vault\\\\Needs_Action\\\\DOCX_Personal_AI_Employee_Hackathon_0.md\")",
+      "Bash(wc:*)",
+      "Bash(uv sync)",
+      "Bash(uv run python:*)",
+      "Bash(powershell:*)",
+      "Bash(where:*)",
+      "Bash(pm2 status)",
+      "WebSearch",
+      "WebFetch(domain:www.odoo.com)",
+      "WebFetch(domain:www.cybrosys.com)",
+      "WebFetch(domain:arsalanyasin.com.au)",
+      "Bash(pm2 reload:*)",
+      "Bash(pm2 save)",
+      "Bash(curl:*)",
+      "Bash(docker ps:*)",
+      "Bash(docker stop:*)",
+      "Bash(docker rm:*)",
+      "Bash(docker run:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker restart:*)",
+      "Bash(set:*)",
+      "Bash(uv add:*)",
+      "Bash(findstr:*)",
+      "Bash(pm2 restart:*)",
+      "Bash(pm2 start ecosystem.config.js --only action-processor)",
+      "Bash(pm2 stop:*)",
+      "Bash(pm2 logs:*)",
+      "Bash(pm2 status --no-color)",
+      "Bash(pm2 jlist:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "email-mcp",
+    "odoo-mcp"
+  ]
+}

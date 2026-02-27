@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(copy \"Needs_Action\\\\FILE_Basic list.md\" \"Done\\\\FILE_Basic list.md\")",
+      "Bash(copy:*)"
+    ]
+  }
+}

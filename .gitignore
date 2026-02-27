@@ -1,0 +1,74 @@
+# ============================================
+# Digital FTE Vault - .gitignore
+# ============================================
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+
+# ── Virtual environments ─────────────────────
+.venv/
+venv/
+ENV/
+
+# ── Credentials & Tokens (CRITICAL) ─────────
+# Google OAuth
+credentials.json
+token.json
+*.token.json
+client_secret*.json
+
+# Environment variables (passwords, API keys)
+.env
+.env.local
+.env.production
+!.env.example
+
+# ── Session Data (CRITICAL) ─────────────────
+# WhatsApp browser session (contains cookies/auth)
+whatsapp_session/
+
+# ── State Tracker Files ─────────────────────
+# Watcher dedup state (contains contact names/IDs)
+.gmail_processed_ids.json
+.whatsapp_processed_ids.json
+.action_processor_done.json
+AI_Employee_Vault/.gmail_processed_ids.json
+AI_Employee_Vault/.whatsapp_processed_ids.json
+AI_Employee_Vault/.action_processor_done.json
+
+# ── Vault Logs (contain email/message data) ──
+AI_Employee_Vault/Logs/*.json
+
+# ── Obsidian Internal Files ──────────────────
+AI_Employee_Vault/.obsidian/workspace.json
+AI_Employee_Vault/.obsidian/workspace-mobile.json
+AI_Employee_Vault/.obsidian/graph.json
+AI_Employee_Vault/.trash/
+
+# ── Debug & Temp Files ───────────────────────
+# Screenshots may reveal account info
+twitter_dry_run_preview.png
+whatsapp_debug.png
+AI_Employee_Vault/Temp/
+*.tmp
+
+# ── Windows Artifacts ────────────────────────
+nul
+Thumbs.db
+Desktop.ini
+
+# ── PM2 Logs ─────────────────────────────────
+*.pm2
+logs/
+
+# ── OS Files ─────────────────────────────────
+.DS_Store
+.DS_Store?
+._*

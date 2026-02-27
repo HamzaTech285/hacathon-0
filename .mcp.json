@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "email-mcp": {
+      "command": "uv",
+      "args": ["run", "python", "mcp-servers/email-mcp/server.py"],
+      "cwd": "C:\\Digital-FTE-Vault"
+    },
+    "odoo-mcp": {
+      "command": "uv",
+      "args": ["run", "python", "mcp-servers/odoo-mcp/server.py"],
+      "cwd": "C:\\Digital-FTE-Vault"
+    }
+  }
+}

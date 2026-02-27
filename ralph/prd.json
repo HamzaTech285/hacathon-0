@@ -1,0 +1,51 @@
+{
+  "project": "Digital FTE - AI Employee",
+  "branchName": "gold-tier",
+  "description": "Weekly CEO Briefing and System Health Tasks",
+  "userStories": [
+    {
+      "id": "CEO-001",
+      "title": "Generate Weekly CEO Briefing",
+      "description": "As a CEO, I want a comprehensive weekly briefing summarizing business performance, completed work, and bottlenecks.",
+      "acceptanceCriteria": [
+        "Briefing file created in Briefings/ folder",
+        "Contains Executive Summary section",
+        "Contains Revenue section with MTD figures",
+        "Contains Completed Work section",
+        "Contains Bottlenecks section",
+        "Logged to Logs/YYYY-MM-DD.json"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": "Run weekly-briefing skill"
+    },
+    {
+      "id": "CEO-002",
+      "title": "Check System Health",
+      "description": "As a system admin, I want to verify all PM2 processes are running correctly.",
+      "acceptanceCriteria": [
+        "Health check script runs successfully",
+        "All PM2 processes show online status",
+        "No critical errors in logs",
+        "Dashboard.md updated with health status"
+      ],
+      "priority": 2,
+      "passes": false,
+      "notes": "Run scripts/health_check.py"
+    },
+    {
+      "id": "CEO-003",
+      "title": "Review Pending Approvals",
+      "description": "As a manager, I want a summary of items waiting for my approval.",
+      "acceptanceCriteria": [
+        "List all files in Pending_Approval/ folder",
+        "Categorize by type (email, social, payment)",
+        "Flag items older than 24 hours",
+        "Create summary in Plans/ folder"
+      ],
+      "priority": 3,
+      "passes": false,
+      "notes": "Check Pending_Approval/ folder"
+    }
+  ]
+}
